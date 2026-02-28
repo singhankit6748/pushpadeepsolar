@@ -1,0 +1,69 @@
+.\server.py:28:1: E302 expected 2 blank lines, found 1
+.\server.py:32:80: E501 line too long (83 > 79 characters)
+.\server.py:34:1: E302 expected 2 blank lines, found 1
+.\server.py:38:1: E302 expected 2 blank lines, found 1
+.\server.py:45:1: E302 expected 2 blank lines, found 1
+.\server.py:53:80: E501 line too long (83 > 79 characters)
+.\server.py:57:1: E302 expected 2 blank lines, found 1
+.\server.py:68:1: E302 expected 2 blank lines, found 1
+.\server.py:80:1: E302 expected 2 blank lines, found 1
+.\server.py:93:1: E302 expected 2 blank lines, found 1
+.\server.py:101:1: E305 expected 2 blank lines after class or function definition, found 1
+.\server.py:102:80: E501 line too long (252 > 79 characters)
+.\server.py:103:80: E501 line too long (249 > 79 characters)
+.\server.py:104:80: E501 line too long (230 > 79 characters)
+.\server.py:105:80: E501 line too long (239 > 79 characters)
+.\server.py:106:80: E501 line too long (231 > 79 characters)
+.\server.py:107:80: E501 line too long (229 > 79 characters)
+.\server.py:111:80: E501 line too long (322 > 79 characters)
+.\server.py:112:80: E501 line too long (328 > 79 characters)
+.\server.py:113:80: E501 line too long (326 > 79 characters)
+.\server.py:114:80: E501 line too long (308 > 79 characters)
+.\server.py:115:80: E501 line too long (305 > 79 characters)
+.\server.py:116:80: E501 line too long (301 > 79 characters)
+.\server.py:124:80: E501 line too long (142 > 79 characters)
+.\server.py:126:80: E501 line too long (234 > 79 characters)
+.\server.py:151:80: E501 line too long (108 > 79 characters)
+.\server.py:152:80: E501 line too long (90 > 79 characters)
+.\server.py:161:80: E501 line too long (141 > 79 characters)
+.\server.py:163:80: E501 line too long (150 > 79 characters)
+.\server.py:167:80: E501 line too long (82 > 79 characters)
+.\server.py:186:80: E501 line too long (84 > 79 characters)
+.\server.py:187:80: E501 line too long (90 > 79 characters)
+.\server.py:196:80: E501 line too long (144 > 79 characters)
+.\server.py:198:80: E501 line too long (124 > 79 characters)
+.\server.py:223:80: E501 line too long (86 > 79 characters)
+.\server.py:224:80: E501 line too long (90 > 79 characters)
+.\server.py:233:80: E501 line too long (146 > 79 characters)
+.\server.py:260:80: E501 line too long (172 > 79 characters)
+.\server.py:262:80: E501 line too long (98 > 79 characters)
+.\server.py:263:80: E501 line too long (87 > 79 characters)
+.\server.py:271:80: E501 line too long (298 > 79 characters)
+.\server.py:272:80: E501 line too long (279 > 79 characters)
+.\server.py:273:80: E501 line too long (300 > 79 characters)
+.\server.py:274:80: E501 line too long (289 > 79 characters)
+.\server.py:275:80: E501 line too long (299 > 79 characters)
+.\server.py:276:80: E501 line too long (299 > 79 characters)
+.\server.py:277:80: E501 line too long (290 > 79 characters)
+.\server.py:278:80: E501 line too long (249 > 79 characters)
+.\server.py:279:80: E501 line too long (301 > 79 characters)
+.\server.py:280:80: E501 line too long (293 > 79 characters)
+.\server.py:284:1: E302 expected 2 blank lines, found 1
+.\server.py:288:1: E302 expected 2 blank lines, found 1
+.\server.py:297:1: E302 expected 2 blank lines, found 1
+.\server.py:306:1: E302 expected 2 blank lines, found 1
+.\server.py:315:1: E302 expected 2 blank lines, found 1
+.\server.py:324:1: E302 expected 2 blank lines, found 1
+.\server.py:329:1: E302 expected 2 blank lines, found 1
+.\server.py:334:1: E302 expected 2 blank lines, found 1
+.\server.py:338:1: E302 expected 2 blank lines, found 1
+.\server.py:346:1: E302 expected 2 blank lines, found 1
+.\server.py:351:1: E302 expected 2 blank lines, found 1
+.\server.py:355:80: E501 line too long (178 > 79 characters)
+.\server.py:356:80: E501 line too long (181 > 79 characters)
+.\server.py:357:80: E501 line too long (174 > 79 characters)
+.\server.py:358:80: E501 line too long (156 > 79 characters)
+.\server.py:359:80: E501 line too long (155 > 79 characters)
+.\server.py:360:80: E501 line too long (172 > 79 characters)
+.\server.py:361:80: E501 line too long (176 > 79 characters)
+.\server.py:383:1: E302 expected 2 blank lines, found 1

@@ -1,0 +1,188 @@
+/* Solar Company Custom Styles */
+
+/* Sticky CTA Buttons */
+.sticky-cta-container {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.sticky-cta-btn {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.sticky-cta-btn:hover {
+    transform: scale(1.1);
+}
+
+.call-btn {
+    background: linear-gradient(135deg, #0284C7 0%, #0369a1 100%);
+    color: white;
+}
+
+.whatsapp-btn {
+    background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+    color: white;
+}
+
+/* Hero Section */
+.hero-gradient {
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.05) 0%, rgba(249, 115, 22, 0.05) 100%);
+}
+
+/* Service Card Hover Effects */
+.service-icon-container {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.1) 0%, rgba(249, 115, 22, 0.1) 100%);
+}
+
+.service-card:hover .service-icon-container {
+    background: linear-gradient(135deg, #0284C7 0%, #F97316 100%);
+    @apply text-white;
+}
+
+/* Stats Counter Animation */
+.stat-number {
+    @apply text-4xl md:text-5xl font-bold;
+    background: linear-gradient(135deg, #0284C7 0%, #F97316 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Quote Form Card */
+.quote-form-card {
+    @apply bg-white rounded-3xl p-6 md:p-8;
+    box-shadow: 0 20px 60px rgba(2, 132, 199, 0.15);
+}
+
+/* Mobile Navigation */
+.mobile-menu {
+    @apply fixed inset-0 bg-white z-50 transform transition-transform duration-300;
+}
+
+.mobile-menu.closed {
+    transform: translateX(100%);
+}
+
+.mobile-menu.open {
+    transform: translateX(0);
+}
+
+/* Project Gallery Card */
+.project-card {
+    @apply relative overflow-hidden rounded-2xl;
+}
+
+.project-card img {
+    @apply transition-transform duration-500;
+}
+
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+.project-overlay {
+    @apply absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 transition-opacity duration-300;
+}
+
+.project-card:hover .project-overlay {
+    @apply opacity-100;
+}
+
+/* FAQ Accordion */
+.faq-item {
+    @apply border-b border-slate-100 last:border-0;
+}
+
+/* Blog Card */
+.blog-card {
+    @apply bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300;
+}
+
+.blog-card img {
+    @apply transition-transform duration-500;
+}
+
+.blog-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Google Map Container */
+.map-container {
+    @apply rounded-2xl overflow-hidden shadow-lg;
+    height: 400px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Schema Markup - Hidden */
+.schema-markup {
+    display: none;
+}
+
+/* Rating Stars */
+.star-filled {
+    @apply text-yellow-400;
+}
+
+.star-empty {
+    @apply text-slate-300;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+    .sticky-cta-container {
+        bottom: 1rem;
+        right: 1rem;
+    }
+    
+    .sticky-cta-btn {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+/* Custom selection color */
+::selection {
+    background: rgba(2, 132, 199, 0.2);
+    color: #0F172A;
+}
+
+/* Focus states for accessibility */
+a:focus-visible,
+button:focus-visible {
+    @apply outline-none ring-2 ring-primary ring-offset-2;
+}
+
+/* Loading spinner */
+.spinner {
+    @apply w-5 h-5 border-2 border-white/30 border-t-white rounded-full;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

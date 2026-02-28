@@ -1,0 +1,129 @@
+{
+  "brand_identity": {
+    "name": "Pushpadeep Global Trade and Services",
+    "persona": "E1 - The Anti-AI Designer",
+    "tone": "Trustworthy, Professional, Energetic, Sustainable, Official",
+    "theme_mode": "light",
+    "logo_url": "https://customer-assets.emergentagent.com/job_solar-chandrapur/artifacts/mb1i0ot5_solar%20business.jpeg"
+  },
+  "typography": {
+    "headings": {
+      "family": "Outfit, sans-serif",
+      "weights": ["500", "600", "700"],
+      "letter_spacing": "tracking-tight",
+      "usage": "Use for all H1-H6. Bold and geometric."
+    },
+    "body": {
+      "family": "Plus Jakarta Sans, sans-serif",
+      "weights": ["400", "500", "600"],
+      "usage": "Use for paragraphs, UI text, and data."
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#0284C7",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F97316",
+      "secondary_foreground": "#FFFFFF",
+      "accent": "#F0F9FF",
+      "accent_foreground": "#0F172A",
+      "background": "#F8FAFC",
+      "foreground": "#0F172A",
+      "muted": "#F1F5F9",
+      "muted_foreground": "#64748B",
+      "card": "#FFFFFF",
+      "card_foreground": "#0F172A",
+      "border": "#E2E8F0"
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(to right, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.4) 100%)",
+      "solar_glow": "linear-gradient(135deg, #0284C7 0%, #F97316 100%)"
+    },
+    "status": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444"
+    }
+  },
+  "layout_strategies": {
+    "spacing_scale": "Use 2x standard padding. Sections should have py-20 or py-24. Cards p-8.",
+    "grid_system": "Bento Grid for Services. Asymmetrical 'Tetris' grid for Projects.",
+    "container_width": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "mobile_first": "Stack everything on mobile. Use hidden/block for complex visual switches."
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/70 border border-white/20 shadow-sm",
+    "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300",
+    "borders": "border border-slate-100",
+    "radius": "rounded-2xl"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 rounded-full px-8 py-4 font-semibold shadow-lg shadow-primary/20 transition-all hover:-translate-y-1",
+      "secondary": "bg-white text-primary border-2 border-primary/20 hover:border-primary hover:bg-primary/5 rounded-full px-8 py-4 font-semibold transition-all",
+      "cta_sticky": "fixed bottom-4 right-4 z-50 shadow-2xl animate-bounce-subtle"
+    },
+    "cards": {
+      "service_card": "bg-white rounded-3xl p-8 border border-slate-100 shadow-sm hover:shadow-xl hover:border-primary/20 transition-all group",
+      "testimonial_card": "bg-slate-50 rounded-2xl p-8 relative"
+    },
+    "forms": {
+      "input_style": "bg-white border-slate-200 focus:border-primary focus:ring-primary/20 h-12 rounded-xl"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero",
+        "url": "https://images.unsplash.com/photo-1711224116673-fd729b3db180",
+        "alt": "Modern Indian home with solar panels",
+        "description": "Primary hero image showing residential solar adoption."
+      },
+      {
+        "category": "commercial",
+        "url": "https://images.pexels.com/photos/35454190/pexels-photo-35454190.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Commercial solar installation",
+        "description": "For 'Commercial' and 'Government Projects' sections."
+      },
+      {
+        "category": "installation",
+        "url": "https://images.pexels.com/photos/9875448/pexels-photo-9875448.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Solar technician working",
+        "description": "For 'Services' and 'About Us' team context."
+      },
+      {
+        "category": "panel_detail",
+        "url": "https://images.unsplash.com/photo-1559079680-d7d0f01f7cfd",
+        "alt": "Close up of solar panels",
+        "description": "Background texture or feature highlight."
+      }
+    ],
+    "icons": "Use 'lucide-react' for all UI icons. Use 'Sun', 'Zap', 'Home', 'Building2', 'Leaf', 'Award', 'Phone', 'MessageCircle' (WhatsApp)."
+  },
+  "content_strategy": {
+    "seo_keywords": ["Solar Panel Installation Chandrapur", "Solar EPC Nagpur", "PM Surya Ghar Yojana", "Solar Subsidy Maharashtra", "Commercial Solar Pune"],
+    "trust_signals": ["100+ Successful Installations", "Government Approved Vendor", "5-Year Maintenance Warranty", "Subsidy Assistance"],
+    "key_sections": {
+      "hero": "Headline: 'Switch to Solar & Save 100% Electricity Bills'. Sub: 'Trusted by 100+ homes in Maharashtra. Government Subsidy Available.' CTA: 'Get Free Quote'.",
+      "services": ["Residential Rooftop", "Commercial Solar", "Industrial EPC", "Solar Water Pumps", "Government Projects", "Maintenance (O&M)", "Consultancy"],
+      "scheme": "Dedicated section for 'PM Surya Ghar Muft Bijli Yojana' explaining ₹78,000 subsidy."
+    }
+  },
+  "universal_guidelines": [
+    "Do not use gradients for text.",
+    "Use 2x padding everywhere.",
+    "Interactive elements must have hover states.",
+    "Mobile menu must be fully functional.",
+    "All images must be lazy loaded.",
+    "Use data-testid for all interactive elements.",
+    "Ensure high contrast for text (APCA standards)."
+  ],
+  "instructions_to_main_agent": [
+    "Implement the 'Switch to Solar' hero with the residential image.",
+    "Create a 'Government Subsidy' calculator/info section using the PM Surya Ghar details.",
+    "Build a 'Bento Grid' for the 7 services.",
+    "Ensure the 'Call Now' and 'WhatsApp' buttons are sticky on mobile.",
+    "Use the specific blue (#0284C7) and orange (#F97316) from the palette to match the logo vibe.",
+    "The Contact form must include 'City' dropdown with Maharashtra cities (Chandrapur, Nagpur, Pune, etc.)."
+  ]
+}
