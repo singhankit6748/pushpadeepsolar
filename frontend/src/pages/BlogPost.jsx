@@ -13,7 +13,7 @@ export default function BlogPost() {
 
   useEffect(() => {
     fetchPost();
-  }, [slug]);
+  }, [slug, fetchPost]);
 
   const fetchPost = async () => {
     try {
