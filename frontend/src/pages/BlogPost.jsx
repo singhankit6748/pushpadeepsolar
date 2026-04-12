@@ -11,10 +11,7 @@ export default function BlogPost() {
   const [post, setPost] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
-    fetchPost();
-  }, [slug, fetchPost]);
-
+useEffect(() => {
   const fetchPost = async () => {
     try {
       const response = await axios.get(`${API}/blog/${slug}`);
@@ -26,6 +23,9 @@ export default function BlogPost() {
       setLoading(false);
     }
   };
+
+  fetchPost();
+}, [slug]);
 
   if (loading) {
     return (
